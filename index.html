@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geografski Kviz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-background">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+    <div class="container glass-panel">
+        <div class="header">
+            <h1>Geografski Kviz <span class="globe-icon">🌍</span></h1>
+            <div id="score-container" class="hide">
+                <span id="score-text">Bodovi: 0</span>
+            </div>
+        </div>
+        <div id="quiz-container">
+            <div id="question-container" class="hide">
+                <div id="question" class="question-text">Pitanje ide ovdje</div>
+                <div id="answer-buttons" class="btn-grid">
+                    <!-- Gumbi za odgovore će biti generirani dinamički -->
+                </div>
+            </div>
+            <div id="results-container" class="hide result-panel">
+                <h2>Kviz Završen!</h2>
+                <p id="final-score">Vaš rezultat: 0/5</p>
+                <button id="restart-btn" class="btn primary-btn">Igraj Ponovno</button>
+            </div>
+        </div>
+        <div class="controls">
+            <div id="difficulty-selection">
+                <p>Odaberite težinu:</p>
+                <div class="btn-grid difficulty-grid">
+                    <button class="btn secondary-btn difficulty-btn" data-level="easy">Lagano (Easy)</button>
+                    <button class="btn secondary-btn difficulty-btn" data-level="medium">Srednje (Medium)</button>
+                    <button class="btn secondary-btn difficulty-btn" data-level="hard">Teško (Hard)</button>
+                    <button class="btn primary-btn difficulty-btn" data-level="all">Sve razine</button>
+                </div>
+            </div>
+            <button id="next-btn" class="btn secondary-btn hide">Sljedeće Pitanje</button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
